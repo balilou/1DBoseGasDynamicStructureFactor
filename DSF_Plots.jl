@@ -39,7 +39,7 @@ Plt.annotate!((-0.15, 0.8), Plt.text(L"f(z)", 16, :center, rotation = 90), subpl
 Plt.annotate!((0.75, 0.65), Plt.text(L"\propto z^{-1/3}", 16, :center), subplot=2)
 Plt.xlims!(1e0, 1e4, subplot=2)
 Plt.ylims!(2e-2, 1.1e0, subplot=2)
-Plt.savefig("fz.pdf")
+Plt.savefig("fz.svg")
 
 # Dynamic structure factor
 S = @. f/(z^2+f^2)
@@ -63,7 +63,7 @@ Sy = BSK.interpolate(y[iy0:end], S_KPZ[iy0:end] .- t, BSK.BSplineOrder(4))
 y0 = find_zero(Sy, 1-t)
 
 sf = z0/y0
-println("KPZ scaling factor: $(sf)")
+println("KPZ scaling factor: $(1/sf)")
 
 # S(z) algebraic fit
 
@@ -107,4 +107,4 @@ Plt.annotate!((-0.15, 0.8), Plt.text(L"S(z)", 16, :center, rotation=90), subplot
 Plt.annotate!((0.75, 0.65), Plt.text(L"\propto z^{-7/3}", 16, :center), subplot=2)
 Plt.xlims!(1e0, 1e2, subplot=2)
 Plt.ylims!(1e-5, 1.01e0, subplot=2)
-Plt.savefig("Sz.pdf")
+Plt.savefig("Sz.svg")

@@ -23,7 +23,7 @@ Plt.plot(y,f)
 Plt.xlims!(-2.4,2.4)
 Plt.ylims!(-0.02, 0.6)
 Plt.plot!(xlabel=L"y", ylabel=L"f(y)", guidefontsize=12, tickfontsize=12, framestyle=:box, legend=false)
-Plt.savefig("f_KPZ(y).pdf")
+Plt.savefig("f_KPZ(y).svg")
 
 # k array
 kmin = 1e-2
@@ -44,7 +44,7 @@ Plt.plot!(xlabel=L"k", ylabel=L"\hat f(k)", guidefontsize=12, tickfontsize=12, f
 Plt.plot!(k, fk, subplot=2, framestyle=:box, legend=false, inset = Plt.bbox(0.04, 0.05, 0.4, 0.4, :top, :right))
 Plt.xlims!(4, 8, subplot=2)
 Plt.ylims!(-0.0015, 0.004, subplot=2)
-Plt.savefig("fk_KPZ(k).pdf")
+Plt.savefig("fk_KPZ(k).svg")
 
 # z array
 zmin = 1e-2
