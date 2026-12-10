@@ -144,7 +144,8 @@ Since $f(0) = 1$, we also have $\mathcal{S}(0) = 1$. This invites us to define a
 \mathcal{S}_\text{KPZ}(z) = \frac{\mathring{f}(rz)}{\mathring{f}(0)},
 ```
 
-such that $\mathcal{S}_\text{KPZ}(0) = 1$ as well. Here, $r$ is the rescaling parameter given by the ratio of the prefactor of the on-shell damping rate $\gamma_k$ with $\lambda$. The values for this function can be found in the 'S_KPZ.txt' file of the repository.  
-we are now in measure of computing $\mathcal{S}(z)$ from the numerical solution of the lineshape function $f(z)$ and compare it with its KPZ counterpart $\mathcal{S}_\text{KPZ}(z)$ obtained from the exact KPZ scaling function. We fix the value of $r$ such that both curves have the same width at half-maximum, yielding $r = 0.54$. The resulting plot is presented below.
+such that $\mathcal{S}_\text{KPZ}(0) = 1$ as well. 
+Here, $r$ is the rescaling parameter given by the ratio of the prefactor of the on-shell damping rate $\gamma_k$ with $\lambda$. The values for this function can be found in the 'S_KPZ.txt' file of the repository.  
+We are now able to compute $\mathcal{S}(z)$ from the numerical solution of the lineshape function $f(z)$ and compare it with its KPZ counterpart $\mathcal{S}_\text{KPZ}(z)$ obtained from the exact KPZ scaling function. We fix the value of $r$ such that both curves have the same width at half-maximum, yielding $r = 0.54$. The resulting plot is presented below.
 
 ![](Sz.svg)
